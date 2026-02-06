@@ -1,0 +1,145 @@
+{
+  "project_name": "Key's Cake and Bakery",
+  "theme": {
+    "name": "The Golden Crumb",
+    "mode": "light",
+    "emotional_tone": "Premium, Warm, Artisanal, Indulgent"
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Playfair Display",
+        "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap",
+        "usage": "Headings (h1, h2, h3), Hero Text"
+      },
+      {
+        "family": "Lato",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap",
+        "usage": "Body text, Navigation, Buttons"
+      },
+      {
+        "family": "Great Vibes",
+        "url": "https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap",
+        "usage": "Decorative accents, Signatures"
+      }
+    ],
+    "rules": {
+      "h1": "font-serif text-5xl md:text-7xl font-bold tracking-tight text-[#3E2723]",
+      "h2": "font-serif text-4xl md:text-5xl font-semibold text-[#4E342E] mb-6",
+      "h3": "font-serif text-2xl md:text-3xl font-medium text-[#5D4037]",
+      "body": "font-sans text-base md:text-lg text-[#5D4037]/80 leading-relaxed",
+      "nav": "font-sans text-sm uppercase tracking-widest font-bold text-[#3E2723]"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#FDFBF7",
+      "surface": "#FFFFFF",
+      "primary": "#3E2723",
+      "secondary": "#D4AF37",
+      "accent": "#EFEBE9",
+      "text": "#3E2723",
+      "muted": "#A1887F",
+      "border": "#D7CCC8"
+    },
+    "tailwind_config": {
+      "colors": {
+        "cream": "#FDFBF7",
+        "gold": {
+          "DEFAULT": "#D4AF37",
+          "light": "#F4C430",
+          "dark": "#B8860B"
+        },
+        "chocolate": {
+          "DEFAULT": "#3E2723",
+          "light": "#5D4037",
+          "dark": "#281815"
+        },
+        "beige": "#EFEBE9"
+      }
+    }
+  },
+  "visual_enhancers": {
+    "radius": "rounded-lg",
+    "shadows": {
+      "card": "shadow-[0_4px_20px_rgb(0,0,0,0.05)]",
+      "float": "shadow-[0_20px_50px_rgb(62,39,35,0.1)]"
+    },
+    "glassmorphism": {
+      "nav": "bg-[#FDFBF7]/80 backdrop-blur-md border-b border-[#D7CCC8]/30",
+      "overlay": "bg-black/20 backdrop-blur-sm"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_spacing": "py-20 md:py-32",
+    "grids": {
+      "gallery": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "bento": "grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6 auto-rows-[300px]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D4AF37] hover:bg-[#B8860B] text-white px-8 py-3 rounded-full font-bold transition-all transform hover:-translate-y-1 shadow-lg",
+      "secondary": "border-2 border-[#3E2723] text-[#3E2723] hover:bg-[#3E2723] hover:text-white px-8 py-3 rounded-full font-bold transition-all",
+      "ghost": "text-[#3E2723] hover:text-[#D4AF37] font-semibold tracking-wide hover:underline decoration-[#D4AF37] underline-offset-4"
+    },
+    "cards": {
+      "feature": "bg-white p-8 rounded-2xl border border-[#EFEBE9] hover:border-[#D4AF37]/50 transition-colors shadow-sm hover:shadow-md",
+      "product": "group relative overflow-hidden rounded-xl bg-gray-100"
+    },
+    "inputs": {
+      "base": "bg-transparent border-b-2 border-[#D7CCC8] px-0 py-2 focus:border-[#D4AF37] focus:ring-0 rounded-none transition-colors placeholder:text-[#A1887F] text-[#3E2723]"
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.pexels.com/photos/7248037/pexels-photo-7248037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Elegant three-tier wedding cake with flowers",
+      "description": "Main hero background, use with overlay"
+    },
+    "about_baker": {
+      "url": "https://images.pexels.com/photos/16140003/pexels-photo-16140003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Pastry chefs decorating cakes with precision",
+      "description": "For About section, showcasing craftsmanship"
+    },
+    "gallery": [
+      {
+        "url": "https://images.pexels.com/photos/3923555/pexels-photo-3923555.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Black and gold luxury wedding cake",
+        "category": "Wedding"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762918988304-97d4a5840a4a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "White cake with gold ribbons",
+        "category": "Celebration"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761695939616-1c03087c1ce4?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Warm bakery interior",
+        "category": "Atmosphere"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1768057044212-e162077adbbb?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Gourmet dessert display",
+        "category": "Desserts"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install Google Fonts in index.css immediately.",
+    "Do NOT use dark mode. Force light mode styles.",
+    "For the Contact section, use Shadcn Form components but override styles to match the 'Underlined' input style defined in components.inputs.",
+    "Implement a 'Parallax' effect on the Hero section image if possible, or a slow zoom-out animation.",
+    "The Gallery should use a Masonry layout or a Bento grid (spanning different sizes) to look artistic.",
+    "Use 'Gold' (#D4AF37) sparingly - only for Call-to-Actions (CTAs) and key highlights. Too much gold looks cheap.",
+    "Ensure the 'About' section focuses on storytelling - use the Baker image with a text wrap or split layout.",
+    "Add a 'Signature' element using the Great Vibes font under the 'About' heading or in the footer."
+  ],
+  "universal_guidelines": [
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Never use pure black (#000000). Use Dark Chocolate (#3E2723) or Charcoal.",
+    "All interactive elements must have data-testid attributes."
+  ]
+}
